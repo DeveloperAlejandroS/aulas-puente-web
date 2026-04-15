@@ -1,0 +1,344 @@
+<!doctype html>
+<html lang="es" class="scroll-smooth">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Aulas Puente acompana a ninos y ninas en situacion de vulnerabilidad para su reinsercion educativa." />
+    <title>Aulas Puente | Aprender para volver a empezar</title>
+    <link rel="icon" type="image/png" href="assets/images/favicon.png" />
+    <link rel="apple-touch-icon" href="assets/images/favicon.png" />
+
+    <script src="https://cdn.tailwindcss.com?plugins=forms"></script>
+    <script src="assets/js/main.js"></script>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="assets/css/styles.css" />
+  </head>
+  <body class="text-on-surface antialiased selection:bg-black selection:text-white">
+    <header data-blur-target data-site-header class="site-header fixed inset-x-0 top-0 z-50 glass">
+      <div class="max-w-7xl mx-auto px-5 lg:px-8 py-4 flex items-center justify-between">
+        <a href="#inicio" class="brand-link font-extrabold tracking-tight text-lg">
+          <span class="brand-icon-wrap" aria-hidden="true">
+            <img src="assets/images/icon.png" alt="" class="brand-icon-img" />
+          </span>
+          <span>Aulas Puente</span>
+        </a>
+
+        <nav class="hidden lg:flex items-center gap-10 text-sm font-medium">
+          <a class="nav-link is-active" href="#inicio">Inicio</a>
+          <a class="nav-link" href="#programa">Programa</a>
+          <a class="nav-link" href="#metodologia">Metodologia</a>
+          <a class="nav-link" href="#impacto">Impacto</a>
+          <a class="nav-link" href="#contacto">Contacto</a>
+        </nav>
+
+        <div class="hidden lg:flex items-center gap-3">
+          <button type="button" data-donate-trigger class="px-5 py-2 rounded-DEFAULT text-sm font-bold primary-btn cta-emerald">Donar</button>
+        </div>
+
+        <button data-mobile-toggle class="lg:hidden inline-flex items-center justify-center w-10 h-10 rounded-DEFAULT bg-white/80" type="button" aria-expanded="false" aria-controls="mobile-panel">
+          <span class="material-symbols-outlined">menu</span>
+        </button>
+      </div>
+
+      <div id="mobile-panel" data-mobile-panel class="mobile-panel lg:hidden bg-white/90">
+        <div class="px-5 py-3 grid gap-3 text-sm font-semibold">
+          <a data-mobile-link href="#inicio">Inicio</a>
+          <a data-mobile-link href="#programa">Programa</a>
+          <a data-mobile-link href="#metodologia">Metodologia</a>
+          <a data-mobile-link href="#impacto">Impacto</a>
+          <a data-mobile-link href="#contacto">Contacto</a>
+        </div>
+      </div>
+    </header>
+
+    <main data-blur-target>
+      <section id="inicio" class="min-h-screen pt-32 pb-24 px-5 lg:px-8">
+        <div class="max-w-7xl mx-auto grid hero-grid gap-8 items-center">
+          <div class="relative overflow-hidden rounded-xl tonal-lift bg-grain reveal">
+            <img class="w-full h-full object-cover contrast-125 min-h-[480px]" src="https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=1400&q=80" alt="Ninas y ninos estudiando en un aula comunitaria" />
+            <div class="absolute left-5 bottom-5 glass rounded-lg px-4 py-3 max-w-sm">
+              <p class="text-sm leading-relaxed">Reintegramos trayectorias escolares con pedagogia flexible, acompanamiento emocional y apoyo familiar.</p>
+            </div>
+          </div>
+
+          <div class="space-y-8 reveal">
+            <p class="eyebrow">Educacion, cuidado y futuro</p>
+            <h1 class="editorial-display font-extrabold">Aprender para volver a empezar</h1>
+            <p class="text-base lg:text-lg leading-relaxed max-w-xl">Aulas Puente conecta a ninos y ninas en situacion de vulnerabilidad extrema con oportunidades reales de permanencia escolar. Creamos un paso intermedio seguro entre la calle y la escuela formal.</p>
+
+            <div class="flex flex-wrap items-center gap-3" id="donar">
+              <a href="#contacto" class="px-7 py-3 rounded-DEFAULT font-bold primary-btn">Conocer el Programa</a>
+              <a href="#contacto" class="px-7 py-3 rounded-DEFAULT font-bold secondary-btn cta-emerald">Ser Voluntario</a>
+              <a href="#historias" class="tertiary-link text-sm">Participa y lee historias</a>
+            </div>
+
+            <div class="grid sm:grid-cols-3 gap-3 pt-2 stagger">
+              <div class="reveal tonal-lift p-4 rounded-lg">
+                <p class="eyebrow">Cobertura</p>
+                <p class="text-2xl font-bold">12 barrios</p>
+              </div>
+              <div class="reveal tonal-lift p-4 rounded-lg">
+                <p class="eyebrow">Aulas activas</p>
+                <p class="text-2xl font-bold">27 sedes</p>
+              </div>
+              <div class="reveal tonal-lift p-4 rounded-lg">
+                <p class="eyebrow">Equipos</p>
+                <p class="text-2xl font-bold">84 mentores</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="programa" class="py-24 px-5 lg:px-8 bg-surface-container-low">
+        <div class="max-w-7xl mx-auto">
+          <div class="grid lg:grid-cols-12 gap-10 items-start">
+            <div class="lg:col-span-4 reveal">
+              <p class="eyebrow">Nuestra mision</p>
+              <h2 class="text-4xl font-semibold mt-2 leading-tight">Una ruta educativa hecha a medida</h2>
+            </div>
+            <div class="lg:col-span-8 grid md:grid-cols-3 gap-4 stagger">
+              <article class="reveal glass rounded-lg p-6 space-y-4">
+                <span class="material-symbols-outlined text-4xl">auto_stories</span>
+                <h3 class="text-xl font-bold">Pedagogia Flexible</h3>
+                <p class="leading-relaxed">Plan de aprendizaje por ritmo y contexto, con metas semanales y tutorias uno a uno.</p>
+              </article>
+              <article class="reveal glass rounded-lg p-6 space-y-4">
+                <span class="material-symbols-outlined text-4xl">favorite</span>
+                <h3 class="text-xl font-bold">Acompanamiento Emocional</h3>
+                <p class="leading-relaxed">Atencion psicosocial constante para reconstruir confianza y sentido de pertenencia.</p>
+              </article>
+              <article class="reveal glass rounded-lg p-6 space-y-4">
+                <span class="material-symbols-outlined text-4xl">groups</span>
+                <h3 class="text-xl font-bold">Apoyo Comunitario</h3>
+                <p class="leading-relaxed">Trabajo coordinado con familias, referentes barriales y escuelas receptoras.</p>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="py-24 px-5 lg:px-8 bg-surface">
+        <div class="max-w-7xl mx-auto">
+          <h2 class="text-3xl font-semibold mb-12 reveal">A quien acompanamos</h2>
+          <div class="grid md:grid-cols-3 gap-4 stagger">
+            <article class="reveal glass rounded-lg p-8 space-y-4">
+              <span class="material-symbols-outlined text-5xl">child_care</span>
+              <h3 class="text-xl font-bold">Ninos y ninas de 6 a 14 anos</h3>
+              <p>Trayectorias escolares interrumpidas por exclusion social y crisis familiares.</p>
+            </article>
+            <article class="reveal glass rounded-lg p-8 space-y-4">
+              <span class="material-symbols-outlined text-5xl">home</span>
+              <h3 class="text-xl font-bold">Infancias en situacion de calle</h3>
+              <p>Con acceso irregular a vivienda, alimentacion y acompanamiento adulto estable.</p>
+            </article>
+            <article class="reveal glass rounded-lg p-8 space-y-4">
+              <span class="material-symbols-outlined text-5xl">route</span>
+              <h3 class="text-xl font-bold">Migracion y desplazamiento</h3>
+              <p>Ninos y ninas que cambiaron de territorio y quedaron fuera del sistema educativo.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="metodologia" class="py-24 px-5 lg:px-8 bg-surface-container-lowest">
+        <div class="max-w-7xl mx-auto">
+          <div class="max-w-3xl reveal">
+            <p class="eyebrow flex items-center gap-2"><span class="material-symbols-outlined bridge-icon" aria-hidden="true">bridge</span><span>Como funciona</span></p>
+            <h2 class="text-4xl font-semibold mt-2">Cruzamos el puente en cuatro etapas</h2>
+          </div>
+
+          <div class="mt-10 progress-bridge" data-progress-bridge></div>
+
+          <div class="grid md:grid-cols-4 gap-10 mt-12 stagger">
+            <article class="reveal space-y-3">
+              <p class="text-3xl font-black">01</p>
+              <h3 class="text-xl font-bold">Ingreso</h3>
+              <p>Deteccion territorial y primera entrevista junto al entorno protector.</p>
+            </article>
+            <article class="reveal space-y-3">
+              <p class="text-3xl font-black">02</p>
+              <h3 class="text-xl font-bold">Nivelacion</h3>
+              <p>Refuerzo de lectoescritura y matematica con evaluaciones quincenales.</p>
+            </article>
+            <article class="reveal space-y-3">
+              <p class="text-3xl font-black">03</p>
+              <h3 class="text-xl font-bold">Sostener</h3>
+              <p>Contencion emocional y trabajo familiar para garantizar continuidad.</p>
+            </article>
+            <article class="reveal space-y-3">
+              <p class="text-3xl font-black">04</p>
+              <h3 class="text-xl font-bold">Reintegro</h3>
+              <p>Inscripcion, seguimiento y mediacion durante los primeros meses de escuela formal.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="impacto" class="py-24 px-5 lg:px-8 bg-black text-white">
+        <div class="max-w-7xl mx-auto">
+          <div class="grid md:grid-cols-4 gap-8 text-center stagger">
+            <article class="reveal">
+              <p class="text-5xl font-black tracking-tight impact-accent" data-counter-target="500" data-counter-prefix="+">+0</p>
+              <p class="eyebrow text-white/70 mt-2">Ninos atendidos</p>
+            </article>
+            <article class="reveal">
+              <p class="text-5xl font-black tracking-tight impact-accent" data-counter-target="95" data-counter-prefix="" data-counter-suffix="%">0%</p>
+              <p class="eyebrow text-white/70 mt-2">Reinsercion escolar</p>
+            </article>
+            <article class="reveal">
+              <p class="text-5xl font-black tracking-tight" data-counter-target="1000" data-counter-prefix="+">+0</p>
+              <p class="eyebrow text-white/70 mt-2">Dias de acompanamiento</p>
+            </article>
+            <article class="reveal">
+              <p class="text-5xl font-black tracking-tight" data-counter-target="42" data-counter-prefix="">0</p>
+              <p class="eyebrow text-white/70 mt-2">Escuelas aliadas</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="historias" class="py-24 px-5 lg:px-8 bg-surface">
+        <div class="max-w-7xl mx-auto">
+          <div class="flex flex-wrap items-end justify-between gap-4 mb-12 reveal">
+            <h2 class="text-4xl font-semibold">Historias de transformacion</h2>
+            <a href="#contacto" class="tertiary-link">Quiero aportar a una historia</a>
+          </div>
+
+          <div class="grid lg:grid-cols-2 gap-4 stagger">
+            <article class="reveal tonal-lift rounded-lg overflow-hidden min-h-[240px] grid md:grid-cols-2">
+              <img class="w-full h-full object-cover" src="https://images.unsplash.com/photo-1503919005314-30d93d07d823?auto=format&fit=crop&w=900&q=80" alt="Retrato de Mateo" />
+              <div class="p-6 space-y-4">
+                <h3 class="text-2xl font-bold">Mateo, 10 anos</h3>
+                <p>"Volvi a leer sin miedo y ahora quiero ser doctor."</p>
+                <button data-story-trigger="mateo" class="tertiary-link text-sm" type="button">Leer historia completa</button>
+              </div>
+            </article>
+
+            <article class="reveal tonal-lift rounded-lg overflow-hidden min-h-[240px] grid md:grid-cols-2">
+              <img class="w-full h-full object-cover" src="https://images.unsplash.com/photo-1542810634-71277d95dcbb?auto=format&fit=crop&w=900&q=80" alt="Retrato de Lucia" />
+              <div class="p-6 space-y-4">
+                <h3 class="text-2xl font-bold">Lucia, 12 anos</h3>
+                <p>"Aca aprendi que mi voz importa y que puedo volver a estudiar."</p>
+                <button data-story-trigger="lucia" class="tertiary-link text-sm" type="button">Leer historia completa</button>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="contacto" class="py-24 px-5 lg:px-8 bg-surface-container-low">
+        <div class="max-w-7xl mx-auto grid lg:grid-cols-2 gap-0 rounded-lg overflow-hidden shadow-[0_20px_40px_rgba(0,0,0,0.04)]">
+          <div class="space-y-5 reveal bg-black text-white p-8 md:p-10">
+            <p class="eyebrow text-white/70">Contacto</p>
+            <h2 class="text-4xl font-semibold">Sumate al puente</h2>
+            <p class="leading-relaxed text-white/90 max-w-xl">Si quieres colaborar, recibir informacion institucional o articular una alianza, escribenos. Nuestro equipo responde en menos de 48 horas habiles.</p>
+            <ul class="space-y-3 text-white/90">
+              <li class="flex gap-2 items-center"><span class="material-symbols-outlined">mail</span> info@aulaspuente.org</li>
+              <li class="flex gap-2 items-center"><span class="material-symbols-outlined">call</span> +57 601 234 5678</li>
+              <li class="flex gap-2 items-center"><span class="material-symbols-outlined">location_on</span> Calle 127 #15-31, Bogota, Colombia</li>
+            </ul>
+          </div>
+
+          <form data-contact-form data-form-endpoint="https://formspree.io/f/xrbkggad" class="reveal bg-white text-on-surface p-6 md:p-10 space-y-4">
+            <div>
+              <label for="nombre" class="block text-sm font-semibold mb-1">Nombre</label>
+              <input id="nombre" name="nombre" type="text" placeholder="Nombre" class="w-full contact-input bg-surface-container-low px-4 py-3" />
+            </div>
+            <div>
+              <label for="email" class="block text-sm font-semibold mb-1">Correo</label>
+              <input id="email" name="email" type="email" placeholder="Email" class="w-full contact-input bg-surface-container-low px-4 py-3" />
+            </div>
+            <div>
+              <label for="mensaje" class="block text-sm font-semibold mb-1">Mensaje</label>
+              <textarea id="mensaje" name="mensaje" rows="4" placeholder="Mensaje" class="w-full contact-input bg-surface-container-low px-4 py-3"></textarea>
+            </div>
+            <button type="submit" class="w-full contact-submit cta-emerald py-3 font-bold">Enviar Mensaje</button>
+            <p data-form-status class="text-sm min-h-5"></p>
+          </form>
+        </div>
+      </section>
+
+      <section class="py-24 px-5 lg:px-8 bg-surface">
+        <div class="max-w-4xl mx-auto text-center space-y-10">
+          <h2 class="text-4xl md:text-5xl font-bold leading-tight">Se parte del puente hacia el futuro</h2>
+          <div class="flex flex-wrap justify-center gap-4">
+            <button type="button" data-donate-trigger class="px-10 py-3 contact-submit cta-emerald font-bold">Ser Voluntario</button>
+            <button type="button" data-donate-trigger class="px-10 py-3 border border-black/30 rounded-[25px] font-medium">Apoyar el Programa</button>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer data-blur-target class="bg-surface py-14 px-5 lg:px-8 border-t border-black/5">
+      <div class="max-w-7xl mx-auto grid md:grid-cols-4 gap-10 text-sm">
+        <div class="space-y-4">
+          <p class="font-semibold">Aulas Puente</p>
+          <p class="text-black/65">Construyendo el puente hacia el futuro, una aula a la vez.</p>
+        </div>
+        <div class="space-y-4">
+          <p class="font-semibold">Contacto</p>
+          <ul class="space-y-2 text-black/65">
+            <li>info@aulaspuente.org</li>
+            <li>+57 601 234 5678</li>
+            <li>Calle 127 #15-31, Bogota, Colombia</li>
+          </ul>
+        </div>
+        <div class="space-y-4">
+          <p class="font-semibold">Enlaces</p>
+          <ul class="space-y-2 text-black/65">
+            <li><button type="button" data-legal-trigger="privacidad" class="footer-link-button">Privacidad</button></li>
+            <li><button type="button" data-legal-trigger="terminos" class="footer-link-button">Terminos</button></li>
+            <li><button type="button" data-legal-trigger="contacto" class="footer-link-button">Contacto</button></li>
+            <li><button type="button" data-legal-trigger="transparencia" class="footer-link-button">Transparencia</button></li>
+          </ul>
+        </div>
+        <div class="space-y-4">
+          <p class="font-semibold">Alianzas</p>
+          <div class="grid grid-cols-2 gap-3 text-[11px] text-black/45">
+            <div class="h-10 bg-white border border-black/10 grid place-items-center">LOGO</div>
+            <div class="h-10 bg-white border border-black/10 grid place-items-center">LOGO</div>
+            <div class="h-10 bg-white border border-black/10 grid place-items-center">LOGO</div>
+            <div class="h-10 bg-white border border-black/10 grid place-items-center">LOGO</div>
+          </div>
+        </div>
+      </div>
+      <div class="max-w-7xl mx-auto mt-10 pt-6 border-t border-black/5 flex flex-wrap gap-3 justify-between text-xs text-black/40">
+        <p>© <span data-current-year></span> Aulas Puente. Construyendo el puente hacia el futuro.</p>
+        <p>Hecho con esperanza</p>
+      </div>
+    </footer>
+
+    <button data-blur-target data-back-to-top class="back-to-top w-11 h-11 rounded-full primary-btn text-white" type="button" aria-label="Volver arriba">
+      <span class="material-symbols-outlined">north</span>
+    </button>
+
+    <div data-story-modal class="story-modal" hidden>
+      <div class="story-modal-panel glass rounded-lg p-6 space-y-4 bg-white">
+        <div class="flex justify-between items-center gap-4">
+          <h3 data-modal-title class="text-2xl font-bold"></h3>
+          <button data-story-close class="modal-close-button w-9 h-9" type="button" aria-label="Cerrar historia">
+            <span class="material-symbols-outlined">close</span>
+          </button>
+        </div>
+        <p data-modal-text class="leading-relaxed"></p>
+      </div>
+    </div>
+
+    <div data-info-modal class="story-modal" hidden>
+      <div class="story-modal-panel glass rounded-lg p-6 space-y-4 bg-white">
+        <div class="flex justify-between items-center gap-4">
+          <h3 data-info-title class="text-2xl font-bold"></h3>
+          <button data-info-close class="modal-close-button w-9 h-9" type="button" aria-label="Cerrar ventana informativa">
+            <span class="material-symbols-outlined">close</span>
+          </button>
+        </div>
+        <div data-info-text class="space-y-3 leading-relaxed"></div>
+      </div>
+    </div>
+  </body>
+</html>
