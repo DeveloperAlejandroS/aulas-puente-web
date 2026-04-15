@@ -59,10 +59,7 @@ Este proyecto prioriza:
 
 ### Contexto academico
 
-Este sitio fue desarrollado como **proyecto academico** para practicar:
-- arquitectura frontend limpia
-- decisiones UI/UX basadas en un brief de diseno
-- integracion de interacciones reales en una landing institucional
+Este sitio fue desarrollado como **proyecto academico**
 
 ---
 
@@ -96,10 +93,7 @@ This project emphasizes:
 
 ### Academic purpose
 
-This website was built as an **academic project** to practice:
-- clean frontend architecture
-- UI/UX decisions guided by a design brief
-- real interaction patterns in a social-impact landing page
+This website was built as an **academic project** 
 
 ---
 
@@ -151,11 +145,6 @@ stitch_aulas_puente_landing_page/
 - **Before:** initial version with simpler structure and less visual/interaction depth.
 - **After:** responsive landing with a more consistent visual system, informational modals, functional contact form, and organized file architecture.
 
-**Current UI snapshot:**
-
-![Aulas Puente UI snapshot](assets/images/screen.png)
-
----
 
 ## Credits
 
